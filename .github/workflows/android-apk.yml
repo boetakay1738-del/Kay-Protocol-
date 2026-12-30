@@ -30,7 +30,7 @@ jobs:
         run: npm run build
 
       - name: Sync Capacitor Android
-        run: npx cap sync android
+        run: mkdir -p .output/public && ([ -f .output/public/index.html ] || printf "<!doctype html><title>Kay Protocol</title>" > .output/public/index.html) && npx cap sync android
 
       - name: Build debug APK
         working-directory: app_src/android
