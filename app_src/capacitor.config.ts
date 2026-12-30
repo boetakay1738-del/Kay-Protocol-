@@ -5,7 +5,7 @@ const config: CapacitorConfig = {
   appName: 'Kay Protocol',
   webDir: '.output/public',
   server: {
-    url: 'https://YOUR-ACTUAL-SITE',
+    url: 'https://kayprotocol-azure.vercel.app',
     cleartext: false
   }
 };
