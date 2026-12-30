@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Kay Protocol",
+      "hasCanvas": false,
+      "bodyTextLen": 634,
+      "bodyTextHash": "172ce08c092aa1d394b5114231e6a819c917529ec3b64ea0a734b63f0a2d6631",
+      "bodyTextPrefix": "KAY PROTOCOL Rule desk · no live feed Desk Analyze Journal Strat",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Kay Protocol",
+      "hasCanvas": false,
+      "bodyTextLen": 960,
+      "bodyTextHash": "a6944bd26e2961648f90b0e66455f06564e92d3c5bb07c301710298c7322b10d",
+      "bodyTextPrefix": "KAY PROTOCOL Rule desk · no live feed Desk Analyze Journal Strat",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

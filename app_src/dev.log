@@ -1,0 +1,17 @@
+
+> dev
+> node scripts/with-app-env.mjs vite dev --host 0.0.0.0 --port 8080
+
+
+  VITE v8.4.4  ready in 2193 ms
+
+  ➜  Local:   http://localhost:8080/
+  ➜  Network: http://172.16.0.2:8080/  eth0
+3:50:38 AM [vite] (ssr) connected.
+Error: aborted
+    at abortIncoming (node:_http_server:840:17)
+    at socketOnClose (node:_http_server:834:3)
+    at Socket.emit (node:events:531:35)
+    at TCP.<anonymous> (node:net:347:12) {
+  code: 'ECONNRESET'
+}

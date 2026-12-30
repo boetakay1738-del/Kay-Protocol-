@@ -1,0 +1,1 @@
+import{p as e,s as t}from"./index-WPJbWfPw.js";var n=e(t(),1);function r(){let[e,t]=(0,n.useState)(!1);return(0,n.useEffect)(()=>t(!0),[]),e}export{r as t};
