@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kay Protocol</string>
+    <string name="title_activity_main">Kay Protocol</string>
+    <string name="package_name">com.kayprotocol.app</string>
+    <string name="custom_url_scheme">com.kayprotocol.app</string>
+</resources>
