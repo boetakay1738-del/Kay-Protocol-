@@ -3,3 +3,8 @@ app_src/node_modules/
 dist/
 app_src/dist/
 grok-workspace.zip
+node_modules/
+app_src/node_modules/
+dist/
+app_src/dist/
+grok-workspace.zip
